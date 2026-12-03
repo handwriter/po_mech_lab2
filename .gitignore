@@ -6,3 +6,4 @@
 *.set
 .DS_Store
 Thumbs.db
+/as/
