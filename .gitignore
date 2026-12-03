@@ -1,0 +1,8 @@
+# Automation Studio: build products and local editor state
+/Binaries/
+/Temp/
+/Diagnosis/
+*.isopen
+*.set
+.DS_Store
+Thumbs.db
